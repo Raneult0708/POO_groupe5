@@ -85,6 +85,49 @@
     - ``1`` Un dossier du patient est modifié
 
 
+## 4
+- Nom du use case:  Création des comptes utilisateurs
+- Acteurs :  Administrateur du système
+- Données en entrées: 
+     - Nom et prénom 
+     - Rôle (Médecin, Infirmier)
+- Pré-conditions : 
+     - L'administrateur est authentifié et connecté
+     - Le système est opérationnel et accessible
+     - Les rôles et permissions sont pré-définis dans le système
+- Scénarios principales :
+     - ``1`` L'administrateur sélectionne "Créer un nouvel utilisateur"
+     - ``2`` L'administrateur remplit le formulaire de création :  Nom, prénom, email, sélection du rôle, informations spécifiques selon le rôle
+     - ``3``  Le système attribue automatiquement les droits de base selon le rôle
+     - ``4`` Affichage des droits attribués pour validation
+     - ``5`` Le système génère un identifiant unique et mot de passe pour l'utilisateur crée
+     -  ``6`` Envoie automatique dans la console
+     -  ``7`` Le système enregistre le compte avec statut "Actif"
+- Scénarios alternatifs :
+- Scénarios d'erreurs :
+- Post-conditions :
+    - ``1`` Un compte utilisateur est créé selon le rôle
+
+## 5
+- Nom du use case:  Consulter dossier patient
+- Acteurs :  Médecin 
+- Données en entrées:  Numéro matricule du patient précédemment reçu lors de l'annonce de la consultation
+- Pré-conditions : 
+     - Authentification du médecin
+     - 
+- Scénarios principales :
+     - ``1`` Le système demande au  médecin de saisir son password pour confirmation de son identité
+     - ``2`` le médecin saisit son mot de passe et valide 
+     - ``3``  Le systéme lui présente le dossier à modifier
+     - ``4`` Le médecin compète ou modifie le dossier et valide       
+     - ``5`` Le système informe que le dossier est mis à jour 
+- Scénarios alternatifs :
+- Scénarios d'erreurs :
+     - ``2`` 
+        - ``1`` Le médecin n'entre pas son bon password
+        - ``2`` Retour à l'étape  2
+- Post-conditions :
+    - ``1`` Un dossier du patient est modifié
 
 ## Les objets du systèmes
 - user

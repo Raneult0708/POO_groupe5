@@ -1,0 +1,39 @@
+Faire une consultation et créer des statistiques
+
+Use Case : Faire une consultation
+
+Acteur : Médecin
+Entrées : Observations, diagnostiques, compte rendu,ordonnance
+Pré-condition : Dossier patient existant et consultation programmée.
+Scénario principal :
+
+	1.	Le médecin ouvre le dossier du patient.
+	2.	Il saisit les informations de consultation.
+	3.	Le système enregistre l’examen.
+
+Alternatives :
+
+	•	Le médecin annule la consultation.
+	•	Consultation hors rendez-vous.
+
+Erreurs :
+
+	•	Perte de connexion → données non enregistrées 
+	•	Champs médicaux obligatoires manquants
+              -Retour a l'étape 2
+
+Post-condition : Une nouvelle consultation apparaît dans l’historique du patient.
+
+
+
+
+Use Case : Créer des statistiques
+
+Acteur : Admin
+Scénario principal :
+
+	1.	Accéder au tableau de bord.
+	2.	Visualiser statistiques (nombre de consultations, nombre de patients,…)
+
+
+
