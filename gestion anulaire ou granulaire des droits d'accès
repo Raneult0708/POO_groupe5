@@ -1,0 +1,10 @@
+La gestion annulaire/granulaire des droits d'accès signifie accorder des autorisations très précises et détaillées aux utilisateurs pour accéder à des ressources spécifiques, plutôt qu'un accès général. Cela permet de contrôler finement qui a le droit de faire quoi, sur quelles données, en fonction de son rôle et de ses besoins précis, réduisant ainsi les risques de sécurité et assurant la conformité. 
+Caractéristiques clés
+Précision : Les autorisations sont définies au niveau le plus fin possible (par exemple, sur un fichier, une colonne de base de données, une fonctionnalité spécifique).
+Principe du moindre privilège : Les utilisateurs n'ont accès qu'aux ressources et aux actions strictement nécessaires à leur travail.
+Flexibilité : Les autorisations peuvent être adaptées aux besoins changeants et aux différents rôles des utilisateurs (contrôle d'accès basé sur les rôles - RBAC).
+Sécurité accrue : En limitant l'accès aux données sensibles, on réduit considérablement le risque de fuites ou d'utilisation non autorisée. 
+Exemples concrets
+Un employé ne pourra accéder qu'aux dossiers et documents nécessaires à son projet, sans avoir accès à l'ensemble du réseau.
+Dans une base de données, un utilisateur peut être autorisé à lire des données, mais pas à les modifier ou les supprimer.
+Un partenaire pourrait se voir accorder un accès limité et temporel pour résoudre un problème client spécifique, sans avoir accès à l'intégralité de l'environnement. 

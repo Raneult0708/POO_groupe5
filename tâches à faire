@@ -1,0 +1,41 @@
+     Liste des actions à faire dans le projet
+
+- définition des acteurs et leurs rôles dans le système
+
+- définition des cas d'utilisations et leurs descriptions textuelles
+
+- réalisation du diagramme de cas d'utilisation
+
+- Identifications des objets du système et leurs caractéristiques (propriétés, actions effectuées, actions subies)
+
+- Identifications des classes, leurs attributs, leurs méthodes, leurs liens  et leurs relations avec les autres classes du système (encapsulations)
+
+- Réalisation du diagramme de classe
+
+- Diagramme de séquence
+
+- Définition de la structure des données (comment les stocker, par quel moyens et leur contenus)
+
+- Définition des vues à chaque étapes dans la console et leur contenus
+
+- Déf. de la structure du code.
+
+- Mise à jour des classes (leurs méthodes, leurs attributs) en fonction des sorties des vues ainsi que le main
+
+- Implémentation des classes 
+
+- Tests unitaires des classes réalisées 
+
+- Corrections si nécessaire
+
+- IMplémentation du main
+
+- Test global
+
+- Corrections si nécessaire
+
+- Rédaction du guide d'utilisation
+
+- Rédaction du rapport en bonne et dur forme
+
+https://chatgpt.com/share/691b9340-0808-8006-8089-89ad36514535
