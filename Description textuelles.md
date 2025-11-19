@@ -145,6 +145,7 @@
          - password
      - actions effectuées 
          - programmer consultation
+         - vérifier disponibilité médecin
          - créer dossier médical
 - médécin
      -  propriétés
@@ -159,6 +160,14 @@
          - programmer consultation
          - créer dossier médical
 - dossier médical
+     - propriétés
+         - patient
+         - 
+         - taille
+         - âge
+     - actions effectuées 
+         - 
+         - 
 - patient
      - propriétés
          - nôm
