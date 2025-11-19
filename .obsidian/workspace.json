@@ -40,8 +40,23 @@
               "icon": "lucide-file",
               "title": "Description textuelles"
             }
+          },
+          {
+            "id": "0ab2dffba67522cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Définitions des objets du système.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Définitions des objets du système"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,11 +219,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "bc252cba9e8c24c3",
+  "active": "0ab2dffba67522cd",
   "lastOpenFiles": [
+    "Description textuelles.md",
+    "Définitions des objets du système.md",
+    "Groupe_5/main.cpp",
+    "Groupe_5/Groupe_5.cbp",
+    "Groupe_5",
     "modifierDossierPatient.md",
     "use case diagram.png",
-    "Description textuelles.md",
     "Epreuve Pratique POO 2025-2026.pdf",
     "Description Textuel.md",
     "faire prescription médicale.txt",
@@ -221,7 +240,6 @@
     "programmationConsultation.md",
     "tâches à faire",
     "af9622d7-a425-498c-9e09-f210e463c8eb.jpeg",
-    "Unconfirmed 420809.crdownload",
-    "description textuelles"
+    "Unconfirmed 420809.crdownload"
   ]
 }
