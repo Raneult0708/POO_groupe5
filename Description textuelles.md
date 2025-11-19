@@ -139,6 +139,8 @@
      - actions effectuées 
          - s'authentifier
          - voir les stats du système
+
+
 - infirmier
      -  propriétés
          - username
@@ -147,46 +149,110 @@
          - programmer consultation
          - vérifier disponibilité médecin
          - créer dossier médical
+
+
 - médécin
      -  propriétés
          - disponibilité 
      - actions effectuées 
          - programmer consultation
          - créer dossier médical
+
+
 - admin
      -  propriétés
          - 
      - actions effectuées 
          - programmer consultation
          - créer dossier médical
+
+
 - dossier médical
      - propriétés
          - patient
-         - 
-         - taille
-         - âge
+         - dateCreation
+         - antécédants
+         - consultations
+         - prescriptions
+         - examensMédicaux
      - actions effectuées 
          - 
          - 
+
+
 - patient
      - propriétés
-         - nôm
+         - nom
          - prénom
          - taille
          - âge
      - actions effectuées 
          - 
          - 
+
+
 - consultation
+     -propriétés
+         - patient
+         - dateConsultation
+         - heureConsultation
+         - motifConsultation
+         - observations
+         - diagnostic
+         - prescriptions
+     - actions effectuées
+         -
+         -
+
+
 - prescription
      - propriétés
-         - nôm
-         - prénom
-         - taille
-         - âge
+         - médicaments
+         - posologie
+         - dateDébut
+         - dateFin
      - actions effectuées 
          - 
          - 
+
+
 - système
+    -propriétés
+         - listeUtilisateurs
+         - listePatients
+         - listeMédecins
+         - listeInfirmiers
+         - listeConsultations
+         - listeDossiermedicaux
+         - listePrescriptions
+         - statistiquesSysteme
+     - actions effectuées
+         - authentifier utilisateur
+         - générer statistiques
+         - sauvegarder données
+         - afficher données
+
+
 - historique des soins
-- 
+    -propriétés
+         - listeDossiermedicaux
+         - listeConsulations
+         - listePrescriptions
+     - actions effectuées
+         -
+         -
+
+
+- statistiques
+    -propriétés
+         - nombreUtilisateurs
+         - nombrePatients
+         - nombreMedecins
+         - nombreInfirmiers
+         - nombreDossiermedicaux
+         - nombreConsultations
+         - nombrePrescriptions
+     - actions effectuées
+         -
+         -
+
