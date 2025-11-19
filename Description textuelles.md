@@ -139,6 +139,8 @@
      -méthodes 
          - s'authentifier
          - voir les stats du système
+
+
 - infirmier
      -  propriétés
          - username
@@ -147,30 +149,45 @@
          - programmer consultation
          - vérifier disponibilité médecin
          - créer dossier médical
+
+
 - médécin
      -  propriétés
          - disponibilité 
      - méthodes 
          - programmer consultation
          - créer dossier médical
+
+
 - admin
      -  propriétés
          - 
      - méthodes 
          - programmer consultation
          - créer dossier médical
+
+
 - dossier médical
      - propriétés
          - patient
-         - numéro matricule
+         - dateCreation
+         - antécédants
+         - consultations
+         - prescriptions
+         - examensMédicaux
          - antécédents
          - consultations
-     - méthodes
+         - numéro matricule
+         - taille
+         - âge
+     - actions effectuées 
          - 
          - 
+
+
 - patient
      - propriétés
-         - Nom
+         - nôm
          - prénom
          - taille
          - âge
@@ -182,19 +199,36 @@
      - méthodes
          - afficher info personnelles
          - 
+
+
 - consultation
-- prescription 
+- prescription
      - propriétés
+         - nôm
+         - prénom
+         - taille
+         - âge
+     - actions effectuées 
          - 
-     - méthodes 
          - 
-         - 
+
+
 - système
+    -propriétés
+         - listeUtilisateurs
+         - listePatients
+         - listeMédecins
+         - listeInfirmiers
+         - listeConsultations
+         - listeDossiermedicaux
+         - listePrescriptions
+         - statistiquesSysteme
+     - actions effectuées
+         - authentifier utilisateur
+         - générer statistiques
+         - sauvegarder données
+         - afficher données
+
+
 - historique des soins
-- statistiques
-- screen 
-     - propriétés
-         - 
-     - méthodes 
-         - 
-         - 
+- 
