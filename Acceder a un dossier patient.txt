@@ -1,0 +1,34 @@
+Description 
+Nom DU USE CASE :
+ Accéder à un dossier patient spécifique 
+
+ACTEURS :
+   Administrateur
+ 
+ DONNEES EN ENTREE:
+    Le cas d'utilisation commence lorsque l'administrateur choisi l'option << Accéder à un dossier patient >> dans son menu
+
+    PRE-CONDITION :
+      Authentification de l'administrateur
+
+SCENARIO PRINCIPALES:
+       1- Le système demande à l'admin l'ID du patient 
+       2- L'admin entre l'ID et valide 
+       3- Le système vérifie si l'ID est correcte 
+       4- Le système vérifie si le dossier patient correspondant à l'ID peut être vu par l'admin
+       5- L'admin accède aux informations du patient
+       
+SCENARIOS ALTERNATIFS : ID correcte mais dossier patient indisponible 
+	l'ID patient est correcte mais dossier patient ne peut pas être vu ( cause: le médécin n'a pas donner on accord )
+	Envoie d'un message par le système notifiant que le dossier est indisiponible 
+	Retour au menu princial de l'admin 
+     
+
+SCENARIOS D'ERREURS :
+        L'ID taper est incorrecte ou n'existe pas
+        Le système envoie un message d'erreur 
+        Retour à l'étape 1
+
+
+POST-CONDITION :
+           L'admin entre les identifiant d'un patient et accede a son dossier.

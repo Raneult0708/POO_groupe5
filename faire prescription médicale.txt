@@ -1,0 +1,39 @@
+Description 
+Nom DU USE CASE :
+ Faire des prescription médicales 
+
+ACTEURS :
+   Médécin
+ 
+ DONNEES EN ENTREE:
+    Le cas d'utilisation commence lorsque le médécin choisi l'option << Faire une consultation >> dans son menu , puis ensuite modifier dossier patient . À la fin 					 de  la modification du dossier on lui demande s'il veut faire une prescription oui ou non . Il choisi oui 
+
+    PRE-CONDITION :
+      Authentification du médécin 
+      
+SCENARIO PRINCIPALES:
+       1- Le système demande au médécin l'ID du patient 
+       2- Le médécin entre l'ID et valide 
+       3- Le système vérifie si l'ID est correcte [ ID correct ] 
+       4- Le système renvoie les informations personnelles du patient et demande au médécin si ces informations sont correcte  [ 1-OUI ; 2-NON ] 
+       5- Le médécin vérifie les information et tape 1 pour OUI ( ca où les infos sont correctes )
+       6- Le système renvoie une  ligne d'écriture 
+       7- Le médécin inscrit la prescription et valide 
+      
+SCENARIOS ALTERNATIFS : Étape 3
+	le médécin choisi 2 pour NON ( les infos ne sont pas correctes )
+	Envoie d'un message de choix d'option par le système : 
+		1- retour à l'étape 1 
+		2- modifier le dossier patient ( dans ce cas les infos du patient ont été mal inscrits ) 
+
+
+SCENARIOS D'ERREURS :
+        L'ID taper est incorrecte ou n'existe pas
+        Le système envoie un message d'erreur 
+        Retour à l'étape 1
+
+SCENARIOS D'ERREURS :
+	Le médécin des caractère autre que ceux associer a chaque option pour un niveau quelconque de choix d'option
+	Le système envoie un message d'erreur et reviens sur la même étape
+
+
