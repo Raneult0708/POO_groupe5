@@ -136,57 +136,65 @@
          - nom
          - prénom
          - rôle
-     - actions effectuées 
+     -méthodes 
          - s'authentifier
          - voir les stats du système
 - infirmier
      -  propriétés
          - username
          - password
-     - actions effectuées 
+     - méthodes 
          - programmer consultation
          - vérifier disponibilité médecin
          - créer dossier médical
 - médécin
      -  propriétés
          - disponibilité 
-     - actions effectuées 
+     - méthodes 
          - programmer consultation
          - créer dossier médical
 - admin
      -  propriétés
          - 
-     - actions effectuées 
+     - méthodes 
          - programmer consultation
          - créer dossier médical
 - dossier médical
      - propriétés
          - patient
-         - 
-         - taille
-         - âge
-     - actions effectuées 
+         - numéro matricule
+         - antécédents
+         - consultations
+     - méthodes
          - 
          - 
 - patient
      - propriétés
-         - nôm
+         - Nom
          - prénom
          - taille
          - âge
-     - actions effectuées 
-         - 
+         - Résidence 
+         - Profession
+         - Téléphone 
+         - Courrier 
+         - Situation matrimoniale
+     - méthodes
+         - afficher info personnelles
          - 
 - consultation
-- prescription
+- prescription 
      - propriétés
-         - nôm
-         - prénom
-         - taille
-         - âge
-     - actions effectuées 
+         - 
+     - méthodes 
          - 
          - 
 - système
 - historique des soins
-- 
+- statistiques
+- screen 
+     - propriétés
+         - 
+     - méthodes 
+         - 
+         - 
