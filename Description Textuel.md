@@ -4,7 +4,7 @@ Nom DU USE CASE :
 
 ACTEURS :
    Medecin
- 
+ - 
  DONNEES EN ENTREE:
     Information personnel lie au patient
 

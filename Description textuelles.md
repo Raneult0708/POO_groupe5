@@ -116,32 +116,33 @@
      - Authentification du médecin
      - 
 - Scénarios principales :
-     - ``1`` Le système demande au  médecin de saisir son password pour confirmation de son identité
-     - ``2`` le médecin saisit son mot de passe et valide 
-     - ``3``  Le systéme lui présente le dossier à modifier
-     - ``4`` Le médecin compète ou modifie le dossier et valide       
-     - ``5`` Le système informe que le dossier est mis à jour 
+     - ``1`` Le médecin sélectionne "Consulter dossier patient"
+     - ``2`` Le système lui demande d'entrer le matricule du patient
+     - ``2`` le médecin saisit le numéro matricul du patient
+     - ``3``  Le systéme lui présente le dossier à consulter
+     - ``4`` Le système le retourne à son menu
 - Scénarios alternatifs :
 - Scénarios d'erreurs :
      - ``2`` 
-        - ``1`` Le médecin n'entre pas son bon password
-        - ``2`` Retour à l'étape  2
+        - ``1`` Le médecin n'entre pas un matricul valide
+        - ``2`` On le lui notifie que le dossier n'existe pas 
+        - ``3`` il est retourné à son menu
 - Post-conditions :
-    - ``1`` Un dossier du patient est modifié
+    - ``1`` le dossier du patient est consulté
 
 ## Les objets du systèmes
 - user
      -  propriétés
          - nom
          - prénom
-         - mot de passe
          - rôle
      - actions effectuées 
          - s'authentifier
          - voir les stats du système
 - infirmier
      -  propriétés
-         
+         - username
+         - password
      - actions effectuées 
          - programmer consultation
          - créer dossier médical
@@ -153,13 +154,30 @@
          - créer dossier médical
 - admin
      -  propriétés
-         - disponibilité 
+         - 
      - actions effectuées 
          - programmer consultation
          - créer dossier médical
 - dossier médical
 - patient
+     - propriétés
+         - nôm
+         - prénom
+         - taille
+         - âge
+     - actions effectuées 
+         - 
+         - 
 - consultation
+- prescription
+     - propriétés
+         - nôm
+         - prénom
+         - taille
+         - âge
+     - actions effectuées 
+         - 
+         - 
 - système
 - historique des soins
 - 

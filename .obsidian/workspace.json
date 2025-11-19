@@ -11,31 +11,28 @@
             "id": "623425501e14aafc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Description Textuel.md",
-                "mode": "source",
-                "source": true
+                "file": "Epreuve Pratique POO 2025-2026.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Description Textuel"
+              "icon": "lucide-file-text",
+              "title": "Epreuve Pratique POO 2025-2026"
             }
           },
           {
             "id": "a821de0be4b5dfcc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Description textuelles.md",
-                "mode": "source",
-                "source": false
+                "file": "babdd16c-1795-443c-a23b-16d1e1a92d69 (1).jpeg"
               },
-              "icon": "lucide-file",
-              "title": "Description textuelles"
+              "icon": "lucide-image",
+              "title": "babdd16c-1795-443c-a23b-16d1e1a92d69 (1)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "e2ba19536043167c",
@@ -220,8 +217,12 @@
   },
   "active": "bc252cba9e8c24c3",
   "lastOpenFiles": [
-    "Description Textuel.md",
+    "u.uxf",
+    "babdd16c-1795-443c-a23b-16d1e1a92d69 (1).jpeg",
     "Description textuelles.md",
+    "Description Textuel.md",
+    "Epreuve Pratique POO 2025-2026.pdf",
+    "6ecf1e70-1eb2-4858-8f08-681b2cb0e071 (1).jpeg",
     "creationDesUsers.md",
     "modifierDossierPatient.md",
     "Faire une consultation et créer des statistiques.txt",
