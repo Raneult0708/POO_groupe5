@@ -1,0 +1,55 @@
+# --- Compilateurs C/C++ ---
+*.o
+*.obj
+*.lo
+*.slo
+*.ilk
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# --- Fichiers de debug ---
+*.dSYM/
+*.pdb
+*.mod
+*.stackdump
+
+# --- Dossiers de compilation ---
+/build/
+/Build/
+/bin/
+/Bin/
+/debug/
+/Debug/
+/release/
+/Release/
+
+# --- Makefiles et CMake ---
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+*.cmake
+Makefile
+*.ninja
+*.ninja_log
+*.ninja_deps
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
+
+# --- Divers ---
+*.log
+*~
+*.bak
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
