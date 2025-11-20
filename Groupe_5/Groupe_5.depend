@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1763676820 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/user.cpp
+	"user.h"
+	<algorithm>
+	<cctype>
+	<iostream>
+	<string>
+	<thread>
+	<ctime>
+
+1763676239 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/user.h
+	<iostream>
+

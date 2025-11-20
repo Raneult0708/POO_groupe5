@@ -34,8 +34,10 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="include/admin.h" />
 		<Unit filename="include/user.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="src/admin.cpp" />
 		<Unit filename="src/user.cpp" />
 		<Extensions />
 	</Project>

@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Définitions des objets du système.md",
+                "file": "Répartition.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Définitions des objets du système"
+              "title": "Répartition"
             }
           }
         ],
@@ -215,8 +215,10 @@
   },
   "active": "8f378388493b868f",
   "lastOpenFiles": [
-    "Répartition.md",
+    "Groupe_5/obj/Debug/src/admin.o",
+    "Groupe_5/Groupe_5.depend",
     "Définitions des objets du système.md",
+    "Répartition.md",
     "Groupe_5/bin/Debug/Groupe_5",
     "Groupe_5/obj/Debug/src/user.o",
     "Groupe_5/obj/Debug/main.o",
@@ -226,7 +228,6 @@
     "Groupe_5/obj/Debug",
     "Groupe_5/obj",
     "Groupe_5/output/main",
-    "Groupe_5/output",
     "Description textuelles.md",
     "modifierDossierPatient.md",
     "use case diagram.png",

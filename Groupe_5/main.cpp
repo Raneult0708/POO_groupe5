@@ -1,5 +1,5 @@
 //test for user class make by Laurent
-/*
+
 #include <iostream>
 #include "./include/user.h"
 using namespace std;
@@ -42,4 +42,4 @@ int main()
         cout << "Échec de l'authentification." << endl;
     }
     return 0;
-}*/
+}
