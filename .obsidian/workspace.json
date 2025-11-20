@@ -4,26 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "2893c34087fc71cd",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "623425501e14aafc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "modifierDossierPatient.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "modifierDossierPatient"
-            }
-          }
-        ]
-      },
-      {
         "id": "e2ba19536043167c",
         "type": "tabs",
         "children": [
@@ -54,9 +34,23 @@
               "icon": "lucide-file",
               "title": "Définitions des objets du système"
             }
+          },
+          {
+            "id": "8f378388493b868f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Répartition.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Répartition"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -113,7 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 473.5
+    "width": 207.5
   },
   "right": {
     "id": "90d1bdfed31c7a1f",
@@ -219,10 +213,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "0ab2dffba67522cd",
+  "active": "8f378388493b868f",
   "lastOpenFiles": [
-    "Description textuelles.md",
     "Définitions des objets du système.md",
+    "Répartition.md",
+    "Description textuelles.md",
     "Groupe_5/main.cpp",
     "Groupe_5/Groupe_5.cbp",
     "Groupe_5",
