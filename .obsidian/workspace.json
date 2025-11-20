@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Répartition.md",
+                "file": "Définitions des objets du système.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Répartition"
+              "title": "Définitions des objets du système"
             }
           }
         ],
@@ -215,8 +215,12 @@
   },
   "active": "8f378388493b868f",
   "lastOpenFiles": [
-    "Définitions des objets du système.md",
+    "Groupe_5/src/user.cpp",
+    "Groupe_5/src",
+    "Groupe_5/include/user.h",
+    "Groupe_5/include",
     "Répartition.md",
+    "Définitions des objets du système.md",
     "Description textuelles.md",
     "Groupe_5/main.cpp",
     "Groupe_5/Groupe_5.cbp",
@@ -231,10 +235,7 @@
     "babdd16c-1795-443c-a23b-16d1e1a92d69 (1).jpeg",
     "6ecf1e70-1eb2-4858-8f08-681b2cb0e071 (1).jpeg",
     "creationDesUsers.md",
-    "Faire une consultation et créer des statistiques.txt",
     "programmationConsultation.md",
-    "tâches à faire",
-    "af9622d7-a425-498c-9e09-f210e463c8eb.jpeg",
-    "Unconfirmed 420809.crdownload"
+    "af9622d7-a425-498c-9e09-f210e463c8eb.jpeg"
   ]
 }

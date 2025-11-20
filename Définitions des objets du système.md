@@ -10,12 +10,14 @@
          - email : String
          - telephone : String
          - dateCreationCompte : Date
+         - role :string
          - dernierLogin:Date
-     - méthodes 
-         - voir les stats du système
+     - méthodes
          + authentifier(password : String) : boolean
          + modifierMotDePasse(oldPwd : String, newPwd : String) : boolean
          + verifierPermission(permission : String) : boolean
+         + creerusername(username: string):void
+         + creerpasswordhash(password:string):void
 
 
 
