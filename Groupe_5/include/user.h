@@ -8,7 +8,7 @@ class user
 {
     public:
         // CONSTRUCTOR
-        user(string nom, string prenom, string password, string role="admin", string email, string telephone);
+        user(string nom, string prenom, string password, string role="admin", string email="", string telephone="");
         user(const user& other);
 
          // DESTRUCTOR
@@ -16,28 +16,28 @@ class user
 
 
         // Getters and Setters
-        string Getid() { return id; }
-        void Setid(string val) { id = val; }
-        string Getnom() { return nom; }
-        void Setnom(string val) { nom = val; }
-        string Getprenom() { return prenom; }
-        void Setprenom(string val) { prenom = val; }
-        string Getrole() { return role; }
-        void Setrole(string val) { role = val; }
-        string Getusername() { return username; }
-        void Setusername(string val) { username = val; }
-        string Getpasswordhash() { return passwordhash; }
-        void Setpasswordhash(string val) { passwordhash = val; }
-        string Getpassword() { return password; }
-        void Setpassword(string val) { password = val; }
-        string Getemail() { return email; }
-        void Setemail(string val) { email = val; }
-        string Gettelephone() { return telephone; }
-        void Settelephone(string val) { telephone = val; }
-        Date Getdate_creation_compte() { return date_creation_compte; }
-        void Setdate_creation_compte(Date val) { date_creation_compte = val; }
-        Date Getdernier_login() { return dernier_login; }
-        void Setdernier_login(Date val) { dernier_login = val; }
+        string Getid() ;
+        void Setid(string val) ;
+        string Getnom() ;
+        void Setnom(string val) ;
+        string Getprenom() ;
+        void Setprenom(string val);
+        string Getrole();
+        void Setrole(string val) ;
+        string Getusername() ;
+        void Setusername(string val) ;
+        string Getpasswordhash() ;
+        void Setpasswordhash(string val) ;
+        string Getpassword();
+        void Setpassword(string val);
+        string Getemail() ;
+        void Setemail(string val) ;
+        string Gettelephone() ;
+        void Settelephone(string val);
+        string Getdate_creation_compte();
+        void Setdate_creation_compte();
+        string Getdernier_login();
+        void Setdernier_login() ;
 
         //Others methods
 
@@ -52,14 +52,14 @@ class user
         string id;
         string role;
         string nom; 
-        string prenom; //!< Member variable "prenom"
-        string username; //!< Member variable "username"
+        string prenom; 
+        string username; 
         string passwordhash;
         string password;
         string email; 
-        string telephone; //!< Member variable "telephone"
-        Date date_creation_compte; 
-        Date dernier_login;
+        string telephone;
+        string date_creation_compte; 
+        string dernier_login;
 };
 
 #endif // USER_H
