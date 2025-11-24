@@ -25,7 +25,6 @@
 - professionnelle de santé (hérite de user)
      -  propriétés
          - matricule : String
-         - role : String
          - planning : Planning
          - habilitations : List (String)
      - méthodes
@@ -33,9 +32,7 @@
 
 
 - infirmier (hérite de professionel de santé) 
-     -  propriétés 
-         - username
-         - password
+     -  propriétés
      - méthodes 
          + programmerConsultation(c : Consultation) : boolean
          + verifierDisponibiliteMedecin(m : Medecin, date : Date, heure : Time) : boolean
@@ -163,7 +160,7 @@
 
 - planning
      - propriétés
-         - proprietaire : ProfessionnelDeSante
+         - proprietaire : string
          - créneauxDisponibles : List(Creneau)
          - rendezVous : List(Consultation)
      - méthodes
@@ -220,4 +217,9 @@
      - méthodes
          - afficher() : string
          - 
-- 
+
+
+
+Medecin --> "*" DossierMedical : consulte
+Infirmier --> DossierMedical : creer/mettreàjour
+DossierMedical "1" -- "1" Patient (agrégation forte)
