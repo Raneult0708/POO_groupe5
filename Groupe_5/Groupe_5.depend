@@ -14,11 +14,14 @@
 1763946320 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/user.h
 	<iostream>
 
-1763943189 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/main.cpp
+1764092125 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/main.cpp
 	<iostream>
 	"./include/user.h"
 	"./include/admin.h"
 	"./include/Database.h"
+	"./include/Statistiques.h"
+	<iostream>
+	"Statistiques.h"
 
 1763943521 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/admin.h
 	"user.h"
@@ -75,7 +78,7 @@
 	<string>
 	"creneau.h"
 
-1763946409 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Database.cpp
+1763990788 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Database.cpp
 	"Database.h"
 	"user.h"
 	<iostream>
@@ -88,4 +91,49 @@
 
 1763946527 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/sha256.h
 	<string>
+
+1764079679 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/Statistiques.h
+	<string>
+
+1764090071 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Statistiques.cpp
+	"Statistiques.h"
+	<sstream>
+	<fstream>
+	<iostream>
+	<string>
+	<vector>
+	<exception>
+
+1764081851 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Patient.cpp
+	"Patient.h"
+
+1764081532 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/Patient.h
+	<string>
+
+1764081863 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Prescription.cpp
+	<iostream>
+
+1764081541 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/Prescription.h
+	<string>
+	<vector>
+	<ctime>
+
+1764081586 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Examenmedical.cpp
+	<iostream>
+
+1764081671 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Antecedent.cpp
+
+1764081895 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Systeme.cpp
+
+1764077683 /home/laurent/Documents/projets C++&&UML/Groupe_5/include/Systeme.h
+	<vector>
+	<string>
+	"user.h"
+
+1764081797 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Consultation.cpp
+	<iostream>
+
+1764081832 source:/home/laurent/Documents/projets C++&&UML/Groupe_5/src/Dossiermedicale.cpp
+	<fstream>
+	<iostream>
 

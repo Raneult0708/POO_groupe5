@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1763729084 source:c:\users\dell\documents\ifri 2e annee\poo\statistiques\main.cpp
+	<iostream>
+	"Statistiques.h"
+
+1763732244 c:\users\dell\documents\ifri 2e annee\poo\statistiques\include\statistiques.h
+	<string>
+
+1763732244 source:c:\users\dell\documents\ifri 2e annee\poo\statistiques\src\statistiques.cpp
+	"Statistiques.h"
+	<sstream>
+
