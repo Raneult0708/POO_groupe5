@@ -5,10 +5,11 @@
 #include <map>
 #include <ctime>
 #include "Patient.h"
+#include "Healthcareprof.h"
+#include "Prescription.h"
 
-// Déclarations anticipées
-class ProfessionnelDeSante;
-class Prescription;
+using namespace std;
+
 
 // Statuts possibles
 enum class StatutConsultation { Planifiee, EnCours, Validee, Annulee };
@@ -17,23 +18,20 @@ class Consultation
 {
 private:
     std::string idConsultation;
-    Patient patient;
-    ProfessionnelDeSante* professionnel;
-    std::time_t dateConsultation;
+    Healthcareprof professionnel;
+    std::string dateConsultation;
     std::string heureConsultation;
-
     std::string motif;
     std::string observations;
     std::string diagnostic;
-
-    std::vector<Prescription> prescriptions;
     StatutConsultation statut;
+    string IdDossierMedical;
 
 public:
+    Consultation();
     Consultation(std::string id,
-                 const Patient& p,
-                 ProfessionnelDeSante* pro,
-                 std::time_t date,
+                 Healthcareprof pro,
+                 std::string date,
                  std::string heure,
                  std::string motifInitial);
 
@@ -42,6 +40,26 @@ public:
     bool modifier(const std::map<std::string, std::string>& changements);
 
     void ajouterPrescription(const Prescription& p);
+
+    //getters and setters
+    string GetidConsultation() const;
+    void SetidConsultation(string i);
+    Healthcareprof Getprofessionnel() const;
+    void Setprofessionnel(Healthcareprof p);
+    string GetdateConsultation() const;
+    void SetdateConsultation(string d);
+    string GetheureConsultation() const;
+    void SetheureConsultation(string h);
+    string Getmotif() const;
+    void Setmotif(string m);
+    string Getobservations() const;
+    void Setobservations(string o);
+    string Getdiagnostic() const;
+    void Setdiagnostic(string d);
+    StatutConsultation Getstatut() const;
+    void Setstatut(StatutConsultation s);
+    string getIdDossierMedical() const;
+    void setIdDossierMedical(const string& IdDossierMedical);
 };
 
 #endif

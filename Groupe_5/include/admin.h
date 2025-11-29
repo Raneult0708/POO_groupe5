@@ -7,6 +7,7 @@ class admin : public user
 {
     public:
     //constructors
+        admin();
         admin(string nom, string prenom, string role="admin", string email="", string telephone="");
         admin(const admin& other);
         //destructor
@@ -15,7 +16,7 @@ class admin : public user
         //others methods
         user creer_compte();
         bool supprimer_compte(long user_id);
-        bool modifier_role(string user_id, string new_role);
+        bool modifier_role(long user_id, string new_role);
 
 
     protected:

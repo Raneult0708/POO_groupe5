@@ -126,3 +126,6 @@ Parce que c’est la partie **backend principal** du projet :
 - Recherche patient, médecin, consultation
     
 - Import/export (bonus très utile pour la note)
+
+
+- les classes patients, dossiermedical, consultation, prescription, examenmedical, 

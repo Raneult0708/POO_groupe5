@@ -12,7 +12,7 @@
 
 using namespace std;
 
-int user::compteurUtilisateurs = 0;
+int user::compteurUtilisateurs = Database::getInstance().getUserCount();
 
 // CONSTRUCTOR
 user::user(){
@@ -97,6 +97,12 @@ void user::Setdernier_login(const std::string& dernier_login_par) {
                     (tm.tm_min < 10 ? "0" : "") + std::to_string(tm.tm_min) + ":" +
                     (tm.tm_sec < 10 ? "0" : "") + std::to_string(tm.tm_sec);
 }
+bool user::Getifpasswordischanged() const{
+    return ifpasswordischanged;
+}
+void user::Setifpasswordischanged(const bool ifp){
+    ifpasswordischanged = ifp;
+}
 
 //Others methods
 void user::creer_username(string nom, string prenom){
@@ -111,7 +117,7 @@ void user::creer_username(string nom, string prenom){
     }
     std::transform(part1_of_username.begin(), part1_of_username.end(), part1_of_username.begin(), ::toupper);
     std::transform(prenom.begin(), prenom.end(), prenom.begin(), ::tolower);
-    string username = part1_of_username + "." + prenom;
+    string username = part1_of_username + "." + prenom + to_string(time(NULL)).substr(5, 4);
     Setusername(username);
 };
 /*
@@ -148,6 +154,11 @@ bool user::modifier_password(string oldPwd, string newPwd){
         Setpassword(newPwd);
         //creer_passwordhash(newPwd);
         this->passwordhash = sha256(newPwd);
+        Database& db = Database::getInstance();
+        user u = db.getUserById(this->id);
+        u.Setpasswordhash(this->passwordhash);
+        db.modifierUserpassword(u);
+        ifpasswordischanged = true;
         return true;
     }
     else {
@@ -172,7 +183,7 @@ string user::generer_password(){
     std::mt19937 generator(static_cast<unsigned int>(std::time(nullptr)));
     std::shuffle(caracteres_possibles.begin(), caracteres_possibles.end(), generator);
     std::uniform_int_distribution<> distribution(0, caracteres_possibles.size() - 1);
-    for (int i = 0; i < 12; ++i) {
+    for (int i = 0; i < 6; ++i) {
         password += caracteres_possibles[distribution(generator)];
     }
     return password;

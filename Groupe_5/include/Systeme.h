@@ -4,6 +4,9 @@
 #include <vector>
 #include <string>
 
+#include <string>
+using namespace std;
+
 #include "user.h"
 //#include "statistiques.h"
 
@@ -20,11 +23,11 @@ class Prescription;
 
 
 
-class systeme
+class Systeme
 {
     public:
-        systeme();
-        ~systeme();
+        Systeme();
+        ~Systeme();
 
         // Méthodes principales
         // Retourne un pointeur vers l'utilisateur authentifié ou nullptr si échec
@@ -52,6 +55,11 @@ class systeme
         vector<Consultation*>& GetlisteConsultations();
         vector<DossierMedical*>& GetlisteDossiers();
         vector<Prescription*>& GetlistePrescriptions();
+        void afficherMainMenu();
+        void afficherAdminMenu();
+        void afficherDossierMedical(long iddossiermedicale);
+        void afficherMedecinMenu();
+        void afficherInfirmierMenu();
     protected:
 
     private:

@@ -2,46 +2,49 @@
 #define EXAMENMEDICAL_H
 
 #include <string>
-//#include "Date.hpp"
-//#include "ProfessionnelDeSante.hpp"
+#include "Healthcareprof.h"
 
-class ExamenMedical {
+#include <string>
+using namespace std;
+class Examenmedical {
 private:
     std::string idExamen;
     std::string typeExamen;
-    //Date dateExamen;
+    string dateExamen;
     std::string resultat;
-    //ProfessionnelDeSante realisePar;
+    Healthcareprof realisePar;
     std::string fichierJoint;
+    string IdDossierMedical;
 
 public:
     // --- Constructeurs ---
-    ExamenMedical() = default;
+    Examenmedical() = default;
 
-    /*ExamenMedical(const std::string& id,
+    Examenmedical(const std::string& id,
                   const std::string& type,
-                  const Date& date,
+                  const string& date,
                   const std::string& resultat,
-                  const ProfessionnelDeSante& pro,
+                  const Healthcareprof& pro,
                   const std::string& fichier);
 
     // --- Getters ---
     std::string getIdExamen() const;
     std::string getTypeExamen() const;
-    Date getDateExamen() const;
+    string getDateExamen() const;
     std::string getResultat() const;
-    ProfessionnelDeSante getRealisePar() const;
+    Healthcareprof getRealisePar() const;
     std::string getFichierJoint() const;
+    string getIdDossierMedical() const;
 
     // --- Setters ---
     void setIdExamen(const std::string& id);
     void setTypeExamen(const std::string& type);
-    void setDateExamen(const Date& date);
+    void setDateExamen(const string& date);
     void setResultat(const std::string& res);
-    void setRealisePar(const ProfessionnelDeSante& pro);
+    void setRealisePar(const Healthcareprof& pro);
     void setFichierJoint(const std::string& fichier);
+    void setIdDossierMedical(const string& IdDossierMedical);
 };
 
-#endif*/
-};
+
 #endif // EXAMENMEDICAL_H

@@ -40,11 +40,16 @@ class user
         void Setdate_creation_compte(const std::string& date_creation_compte_par);
         string Getdernier_login() const;
         void Setdernier_login(const std::string& dernier_login_par) ;
+        bool Getifpasswordischanged() const;
+        void Setifpasswordischanged(const bool ifp);
 
         //Others methods
 
         bool authentifier(string username, string password);
         bool modifier_password(string oldPwd, string newPwd);
+
+
+        static int compteurUtilisateurs;
     protected:
 
     private:
@@ -59,7 +64,7 @@ class user
         string telephone;
         string date_creation_compte; 
         string dernier_login;
-        static int compteurUtilisateurs;
+        bool ifpasswordischanged;
         bool verifier_permission(string permission);
         void creer_username(string nom, string prenom);
         void creer_passwordhash(string password);

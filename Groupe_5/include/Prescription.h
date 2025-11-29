@@ -4,29 +4,50 @@
 #include <string>
 #include <vector>
 #include <ctime>
+#include "Prescription.h"
+#include "Healthcareprof.h"
 
-// Déclaration anticipée
-class Medecin;
+#include <string>
+using namespace std;
 
 class Prescription
 {
 private:
     std::string idPrescription;
-    std::vector<std::string> medicaments;
+    string medicament;
     std::string posologie;
-    std::time_t dateDebut;
-    std::time_t dateFin;
-    Medecin* prescripteur;
-
+    std::string dateDebut;
+    std::string dateFin;
+    Healthcareprof prescripteur;
     bool estValidee;
+    string IdDossierMedical;
 
 public:
+    Prescription();
     Prescription(std::string id,
-                 const std::vector<std::string>& meds,
+                 string med,
                  std::string posologie,
-                 std::time_t dateDebut,
-                 std::time_t dateFin,
-                 Medecin* medecin);
+                 std::string dateDebut,
+                 std::string dateFin,
+                 Healthcareprof medecin);
+
+    //getters and setters
+    string GetidPrescription() const;
+    void SetidPrescription(string i);
+    Healthcareprof Getprescripteur() const;
+    void Setprescripteur(Healthcareprof p);
+    string GetdateDebut() const;
+    void SetdateDebut(string de);
+    string GetdateFin() const;
+    void SetdateFin(string fi);
+    string Getmedicament() const;
+    void Setmedicament(string m);
+    bool GetestValidee() const;
+    void SetestValidee(bool e);
+    string Getposologie() const;
+    void Setposologie(string po);
+    string getIdDossierMedical() const;
+    void setIdDossierMedical(const string& IdDossierMedical);
 
     bool renouveler(int jours);   // prolonge la date de fin
     bool valider();               // valide la prescription

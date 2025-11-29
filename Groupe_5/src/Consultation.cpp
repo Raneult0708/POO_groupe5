@@ -1,18 +1,20 @@
-/*#include "Consultation.h"
+#include "Consultation.h"
 #include <iostream>
+#include <string>
+#include "Prescription.h"
 
 using namespace std;
 
 // ============ CONSTRUCTEUR ============
+Consultation::Consultation(){
+
+}
 Consultation::Consultation(string id,
-                           const Patient& p,
-                           ProfessionnelDeSante* pro,
-                           time_t date,
+                           Healthcareprof pro,
+                           string date,
                            string heure,
                            string motifInitial)
     : idConsultation(id),
-      patient(p),
-      professionnel(pro),
       dateConsultation(date),
       heureConsultation(heure),
       motif(motifInitial)
@@ -20,6 +22,62 @@ Consultation::Consultation(string id,
     observations = "";
     diagnostic = "";
     statut = StatutConsultation::Planifiee;
+}
+
+//getters and setters
+string Consultation::GetidConsultation() const{
+    return idConsultation;
+}
+void Consultation::SetidConsultation(string i){
+    idConsultation = i;
+}
+Healthcareprof Consultation::Getprofessionnel() const{
+    return professionnel;
+}
+void Consultation::Setprofessionnel(Healthcareprof p){
+    professionnel = p;    
+}
+string Consultation::GetdateConsultation() const{
+    return dateConsultation;
+}
+void Consultation::SetdateConsultation(string d){
+    dateConsultation = d;
+}
+string Consultation::GetheureConsultation() const{
+    return heureConsultation;
+}
+void Consultation::SetheureConsultation(string h){
+    heureConsultation = h;
+}
+string Consultation::Getmotif() const{
+    return motif;
+}
+void Consultation::Setmotif(string m){
+    motif = m;
+}
+string Consultation::Getobservations() const{
+    return observations;
+}
+void Consultation::Setobservations(string o){
+    observations = o;
+}
+string Consultation::Getdiagnostic() const{
+    return diagnostic;
+}
+void Consultation::Setdiagnostic(string d){
+    diagnostic = d;
+}
+StatutConsultation Consultation::Getstatut() const{
+    return statut;
+}
+void Consultation::Setstatut(StatutConsultation s){
+    statut = s;
+}
+string Consultation::getIdDossierMedical() const{
+    return IdDossierMedical;
+}
+void Consultation::setIdDossierMedical(const string& id){
+    IdDossierMedical = id;
 }
 
 // ============ VALIDER ============
@@ -69,9 +127,8 @@ bool Consultation::modifier(const map<string, string>& changements)
     return true;
 }
 
-// ============ AJOUT PRESCRIPTION ============
+/*// ============ AJOUT PRESCRIPTION ============
 void Consultation::ajouterPrescription(const Prescription& p)
 {
     prescriptions.push_back(p);
-}
-*/
+}*/

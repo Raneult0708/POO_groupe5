@@ -1,8 +1,15 @@
-/*#include <iostream>
+#include <iostream>
 #include "Patient.h"
 
 using namespace std;
 
+#include <string>
+using namespace std;
+
+
+Patient::Patient(){
+
+}
 
 Patient::Patient(string id, string n, string p, int a, float t,
                  double po, string res, string prof, string tel,
@@ -21,6 +28,81 @@ Patient::Patient(string id, string n, string p, int a, float t,
     situationMatrimoniale = sit;
     edit = false;
 }
+
+//getters and setters
+string Patient::GetIdpatient() const{
+    return idPatient;
+}
+void Patient::SetIdpatient(string i){
+    idPatient = i;
+}
+string Patient::Getnom() const{
+    return nom;
+}
+void Patient::Setnom(string n){
+    nom = n;
+}
+string Patient::Getprenom() const{
+    return prenom;
+}
+void Patient::Setprenom(string p){
+    prenom = p;
+}
+int Patient::Getage() const{
+    return age;
+}
+void Patient::Setage(int a){
+    age = a;
+}
+float Patient::Gettaille() const{
+    return taille;
+}
+void Patient::Settaille(bool t){
+    taille = t;
+}
+double Patient::Getpoids() const{
+    return poids;
+}
+void Patient::Setpoids(double po){
+    poids = po;
+}
+string Patient::Getresidence() const{
+    return residence;
+}
+void Patient::Setresidence(string r){
+    residence = r;
+}
+string Patient::Getprofession() const{
+    return profession;
+}
+void Patient::Setprofession(string pr){
+    profession = pr;
+}
+string Patient::Gettelephone() const{
+    return telephone;
+}
+void Patient::Settelephone(string t){
+    telephone = t;
+}
+string Patient::Getcourriel() const{
+    return courriel;
+}
+void Patient::Setcourriel(string c){
+    courriel = c;
+}
+string Patient::GetsituationMatrimoniale() const{
+    return situationMatrimoniale;
+}
+void Patient::SetsituationMatrimoniale(string s){
+    situationMatrimoniale = s;
+}
+string Patient::getIdDossierMedical() const{
+    return IdDossierMedical;
+}
+void Patient::setIdDossierMedical(const string& id){
+    IdDossierMedical = id;
+}
+
 
 // ceci j'affiche les info du patient
 void Patient::afficherInfos() const
@@ -83,4 +165,3 @@ void Patient::editPatientData()
 
 
 }
-*/

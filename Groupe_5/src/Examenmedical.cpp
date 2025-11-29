@@ -1,12 +1,15 @@
-/*#include "ExamenMedical.h"
+#include "Examenmedical.h"
+
 #include <iostream>
+#include <string>
+using namespace std;
 
 // --- Constructeur complet ---
-ExamenMedical::ExamenMedical(const std::string& id,
+Examenmedical::Examenmedical(const std::string& id,
                              const std::string& type,
-                             const Date& date,
+                             const string& date,
                              const std::string& resultat,
-                             const ProfessionnelDeSante& pro,
+                             const Healthcareprof& pro,
                              const std::string& fichier)
     : idExamen(id),
       typeExamen(type),
@@ -17,51 +20,57 @@ ExamenMedical::ExamenMedical(const std::string& id,
 {}
 
 // --- Getters ---
-std::string ExamenMedical::getIdExamen() const {
+std::string Examenmedical::getIdExamen() const {
     return idExamen;
 }
 
-std::string ExamenMedical::getTypeExamen() const {
+std::string Examenmedical::getTypeExamen() const {
     return typeExamen;
 }
 
-Date ExamenMedical::getDateExamen() const {
+string Examenmedical::getDateExamen() const {
     return dateExamen;
 }
 
-std::string ExamenMedical::getResultat() const {
+std::string Examenmedical::getResultat() const {
     return resultat;
 }
 
-ProfessionnelDeSante ExamenMedical::getRealisePar() const {
+Healthcareprof Examenmedical::getRealisePar() const {
     return realisePar;
 }
 
-std::string ExamenMedical::getFichierJoint() const {
+std::string Examenmedical::getFichierJoint() const {
     return fichierJoint;
+}
+string Examenmedical::getIdDossierMedical() const{
+    return IdDossierMedical;
 }
 
 // --- Setters ---
-void ExamenMedical::setIdExamen(const std::string& id) {
+void Examenmedical::setIdExamen(const std::string& id) {
     idExamen = id;
 }
 
-void ExamenMedical::setTypeExamen(const std::string& type) {
+void Examenmedical::setTypeExamen(const std::string& type) {
     typeExamen = type;
 }
 
-void ExamenMedical::setDateExamen(const Date& date) {
+void Examenmedical::setDateExamen(const string& date) {
     dateExamen = date;
 }
 
-void ExamenMedical::setResultat(const std::string& res) {
+void Examenmedical::setResultat(const std::string& res) {
     resultat = res;
 }
 
-void ExamenMedical::setRealisePar(const ProfessionnelDeSante& pro) {
+void Examenmedical::setRealisePar(const Healthcareprof& pro) {
     realisePar = pro;
 }
 
-void ExamenMedical::setFichierJoint(const std::string& fichier) {
+void Examenmedical::setFichierJoint(const std::string& fichier) {
     fichierJoint = fichier;
-}*/
+}
+void Examenmedical::setIdDossierMedical(const string& id){
+    IdDossierMedical = id;
+}

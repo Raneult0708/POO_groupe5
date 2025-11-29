@@ -1,24 +1,80 @@
-/*#include "Prescription.h"
+#include "Prescription.h"
+#include "Healthcareprof.h"
 #include <iostream>
 
 using namespace std;
 
+#include <string>
+using namespace std;
+
 // ================== CONSTRUCTEUR ==================
+Prescription::Prescription(){
+
+}
 Prescription::Prescription(string id,
-                           const vector<string>& meds,
+                           string meds,
                            string pos,
-                           time_t debut,
-                           time_t fin,
-                           Medecin* doc)
+                           string debut,
+                           string fin,
+                           Healthcareprof doc)
     : idPrescription(id),
-      medicaments(meds),
+      medicament(meds),
       posologie(pos),
       dateDebut(debut),
       dateFin(fin),
-      prescripteur(doc),
-      estValidee(false)
+      prescripteur(doc)
 {
     // le code est propre ici
+}
+
+//getters and setters
+string Prescription::GetidPrescription() const{
+    return idPrescription;
+}
+void Prescription::SetidPrescription(string i){
+    idPrescription = i;
+}
+Healthcareprof Prescription::Getprescripteur() const{
+    return prescripteur;
+}
+void Prescription::Setprescripteur(Healthcareprof p){
+    prescripteur = p;
+}
+string Prescription::GetdateDebut() const{
+    return dateDebut;
+}
+void Prescription::SetdateDebut(string de){
+    dateDebut = de;
+}
+string Prescription::GetdateFin() const{
+    return dateFin;
+}
+void Prescription::SetdateFin(string fi){
+    dateFin = fi;
+}
+string Prescription::Getmedicament() const{
+    return medicament;
+}
+void Prescription::Setmedicament(string m){
+    medicament = m;
+}
+bool Prescription::GetestValidee() const{
+    return estValidee;
+}
+void Prescription::SetestValidee(bool e){
+    estValidee = e;
+}
+string Prescription::Getposologie() const{
+    return posologie;
+}
+void Prescription::Setposologie(string po){
+    posologie = po;
+}
+string Prescription::getIdDossierMedical() const{
+    return IdDossierMedical;
+}
+void Prescription::setIdDossierMedical(const string& id){
+    IdDossierMedical = id;
 }
 
 // ================== RENOUVELER ==================
@@ -48,4 +104,3 @@ bool Prescription::valider()
     estValidee = true;
     return true;
 }
-*/
